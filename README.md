@@ -1,0 +1,2 @@
+# On-the-Uniqueness-of-Symmetric-co-circular-five-body-central-configurations
+This repository contains all the Maple codes developed in the article with the same name as this repository. If you do not have a Maple license, you can also find PDF versions of the corresponding .mw files. The codes are organized into folders according to the section in which each Lemma, Proposition, or Theorem appears.
